@@ -1,0 +1,77 @@
+# Spam Filter AI Configuration File
+
+# Data preprocessing settings
+preprocessing:
+  max_features: 10000          # Maximum number of features for vectorization
+  ngram_range: [1, 2]          # N-gram range for text features
+  min_df: 5                    # Minimum document frequency
+  max_df: 0.95                 # Maximum document frequency
+  remove_stopwords: true       # Whether to remove stop words
+  apply_lemmatization: true    # Whether to apply lemmatization
+  min_word_length: 2           # Minimum word length to keep
+
+# Model-specific configurations
+models:
+  # Naive Bayes classifier settings
+  naive_bayes:
+    alpha: 1.0                 # Smoothing parameter
+
+  # SVM classifier settings
+  svm:
+    kernel: 'rbf'              # Kernel type (linear, poly, rbf, sigmoid)
+    C: 1.0                     # Regularization parameter
+    gamma: 'scale'             # Kernel coefficient
+    probability: true          # Enable probability estimates
+
+  # CNN classifier settings (for future implementation)
+  cnn:
+    embedding_dim: 100         # Word embedding dimension
+    filters: [3, 4, 5]         # Filter sizes for convolutional layers
+    num_filters: 100           # Number of filters per size
+    dropout_rate: 0.5          # Dropout rate for regularization
+    max_sequence_length: 1000  # Maximum sequence length
+
+  # RNN classifier settings (for future implementation)
+  rnn:
+    embedding_dim: 100         # Word embedding dimension
+    hidden_units: 128          # Number of hidden units in RNN
+    dropout_rate: 0.5          # Dropout rate for regularization
+    max_sequence_length: 1000  # Maximum sequence length
+    cell_type: 'LSTM'          # RNN cell type (LSTM, GRU)
+
+# Training settings
+training:
+  test_size: 0.2               # Proportion of data for testing
+  random_state: 42             # Random seed for reproducibility
+  validation_split: 0.1        # Validation split for deep learning models
+  batch_size: 32               # Batch size for training
+  epochs: 10                   # Number of training epochs
+  early_stopping_patience: 3   # Patience for early stopping
+
+# Logging configuration
+logging:
+  level: 'INFO'                # Log level (DEBUG, INFO, WARNING, ERROR, CRITICAL)
+  format: '%(asctime)s - %(name)s - %(levelname)s - %(message)s'
+  file: 'logs/spam_filter.log'  # Log file path
+
+# File paths
+paths:
+  data_dir: 'data'             # Directory for data files
+  models_dir: 'models'         # Directory for saved models
+  logs_dir: 'logs'             # Directory for log files
+
+# Performance settings
+performance:
+  n_jobs: -1                   # Number of parallel jobs (-1 for all cores)
+  cache_size: 200              # Cache size in MB for SVM
+
+# Evaluation settings
+evaluation:
+  metrics: ['accuracy', 'precision', 'recall', 'f1']
+  cross_validation_folds: 5    # Number of folds for cross-validation
+  
+# Feature engineering settings
+features:
+  use_tfidf: true              # Use TF-IDF vectorization
+  use_word2vec: false          # Use Word2Vec embeddings (future feature)
+  use_custom_features: true    # Use custom spam detection features

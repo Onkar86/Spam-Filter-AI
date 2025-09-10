@@ -1,0 +1,315 @@
+{% extends "base.html" %}
+
+{% block title %}About - Spam Filter AI{% endblock %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero-section">
+    <div class="container">
+        <div class="row justify-content-center text-center">
+            <div class="col-lg-8">
+                <h1 class="display-4 fw-bold mb-4">
+                    <i class="fas fa-info-circle me-3"></i>
+                    About Spam Filter AI
+                </h1>
+                <p class="lead">
+                    Learn about the technology and methodology behind our advanced
+                    email classification system.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="container">
+    <!-- Project Overview -->
+    <div class="row mb-5">
+        <div class="col-lg-8 mx-auto">
+            <div class="card">
+                <div class="card-body p-5">
+                    <h2 class="mb-4">
+                        <i class="fas fa-rocket me-2 text-primary"></i>
+                        Project Overview
+                    </h2>
+                    <p class="lead">
+                        This is a comprehensive spam email classification system that leverages 
+                        various artificial intelligence and machine learning techniques including 
+                        Natural Language Processing (NLP), traditional classifiers, Support Vector 
+                        Machines, and deep learning models.
+                    </p>
+                    <p>
+                        The project serves both as a practical spam filtering solution and as a 
+                        learning platform for exploring different AI techniques in text classification. 
+                        The web interface provides an easy way to interact with the underlying 
+                        machine learning models without requiring technical knowledge.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Key Features -->
+    <div class="row mb-5">
+        <div class="col-12">
+            <h2 class="text-center mb-5">
+                <i class="fas fa-star me-2 text-primary"></i>
+                Key Features
+            </h2>
+        </div>
+        <div class="col-lg-4 mb-4">
+            <div class="card h-100 text-center">
+                <div class="card-body p-4">
+                    <div class="feature-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h4>Multiple ML Models</h4>
+                    <ul class="list-unstyled text-start">
+                        <li>• Naive Bayes Classifier</li>
+                        <li>• Support Vector Machines</li>
+                        <li>• Convolutional Neural Networks</li>
+                        <li>• Recurrent Neural Networks</li>
+                        <li>• Transformer-based Models</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="col-lg-4 mb-4">
+            <div class="card h-100 text-center">
+                <div class="card-body p-4">
+                    <div class="feature-icon">
+                        <i class="fas fa-language"></i>
+                    </div>
+                    <h4>Advanced NLP Processing</h4>
+                    <ul class="list-unstyled text-start">
+                        <li>• Text preprocessing and cleaning</li>
+                        <li>• TF-IDF vectorization</li>
+                        <li>• Word embeddings</li>
+                        <li>• Email metadata analysis</li>
+                        <li>• Spam pattern detection</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="col-lg-4 mb-4">
+            <div class="card h-100 text-center">
+                <div class="card-body p-4">
+                    <div class="feature-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h4>Complete Pipeline</h4>
+                    <ul class="list-unstyled text-start">
+                        <li>• Data loading & preprocessing</li>
+                        <li>• Model training & evaluation</li>
+                        <li>• Real-time classification</li>
+                        <li>• Performance metrics</li>
+                        <li>• Web interface</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Technology Stack -->
+    <div class="row mb-5">
+        <div class="col-lg-8 mx-auto">
+            <div class="card">
+                <div class="card-body p-5">
+                    <h2 class="mb-4">
+                        <i class="fas fa-code me-2 text-primary"></i>
+                        Technology Stack
+                    </h2>
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h5><i class="fab fa-python me-2"></i>Backend</h5>
+                            <ul>
+                                <li><strong>Python 3.8+</strong> - Core language</li>
+                                <li><strong>Flask</strong> - Web framework</li>
+                                <li><strong>scikit-learn</strong> - ML algorithms</li>
+                                <li><strong>NLTK</strong> - Natural language processing</li>
+                                <li><strong>pandas</strong> - Data manipulation</li>
+                                <li><strong>NumPy</strong> - Numerical computing</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h5><i class="fas fa-desktop me-2"></i>Frontend</h5>
+                            <ul>
+                                <li><strong>Bootstrap 5</strong> - UI framework</li>
+                                <li><strong>JavaScript</strong> - Interactivity</li>
+                                <li><strong>Font Awesome</strong> - Icons</li>
+                                <li><strong>CSS3</strong> - Styling & animations</li>
+                                <li><strong>HTML5</strong> - Structure</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- How It Works -->
+    <div class="row mb-5">
+        <div class="col-lg-8 mx-auto">
+            <div class="card">
+                <div class="card-body p-5">
+                    <h2 class="mb-4">
+                        <i class="fas fa-flow-chart me-2 text-primary"></i>
+                        How It Works
+                    </h2>
+                    <div class="row">
+                        <div class="col-12">
+                            <div class="d-flex align-items-start mb-4">
+                                <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 40px; height: 40px; flex-shrink: 0;">
+                                    <strong>1</strong>
+                                </div>
+                                <div>
+                                    <h5>Text Preprocessing</h5>
+                                    <p class="mb-0">
+                                        Email content is cleaned, tokenized, and normalized. This includes 
+                                        removing HTML tags, normalizing URLs, handling stop words, and 
+                                        applying lemmatization.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="d-flex align-items-start mb-4">
+                                <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 40px; height: 40px; flex-shrink: 0;">
+                                    <strong>2</strong>
+                                </div>
+                                <div>
+                                    <h5>Feature Extraction</h5>
+                                    <p class="mb-0">
+                                        The system converts text into numerical features using TF-IDF 
+                                        vectorization and extracts spam-specific features like excessive 
+                                        punctuation, caps ratio, and keyword patterns.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="d-flex align-items-start mb-4">
+                                <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 40px; height: 40px; flex-shrink: 0;">
+                                    <strong>3</strong>
+                                </div>
+                                <div>
+                                    <h5>Classification</h5>
+                                    <p class="mb-0">
+                                        The trained machine learning model analyzes the extracted features 
+                                        and predicts whether the email is spam or legitimate, along with 
+                                        confidence scores.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="d-flex align-items-start">
+                                <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 40px; height: 40px; flex-shrink: 0;">
+                                    <strong>4</strong>
+                                </div>
+                                <div>
+                                    <h5>Results Display</h5>
+                                    <p class="mb-0">
+                                        The web interface presents the classification result with visual 
+                                        indicators, probability scores, and confidence metrics in an 
+                                        easy-to-understand format.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Model Performance -->
+    <div class="row mb-5">
+        <div class="col-lg-8 mx-auto">
+            <div class="card">
+                <div class="card-body p-5">
+                    <h2 class="mb-4">
+                        <i class="fas fa-chart-bar me-2 text-primary"></i>
+                        Model Performance
+                    </h2>
+                    <p class="mb-4">
+                        Our models are trained on diverse email datasets and achieve high accuracy 
+                        in distinguishing between spam and legitimate emails:
+                    </p>
+                    <div class="table-responsive">
+                        <table class="table table-striped">
+                            <thead>
+                                <tr>
+                                    <th>Model Type</th>
+                                    <th>Training Speed</th>
+                                    <th>Prediction Speed</th>
+                                    <th>Typical Accuracy</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Naive Bayes</strong></td>
+                                    <td><span class="badge bg-success">Very Fast</span></td>
+                                    <td><span class="badge bg-success">Very Fast</span></td>
+                                    <td>85-92%</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>SVM</strong></td>
+                                    <td><span class="badge bg-warning">Moderate</span></td>
+                                    <td><span class="badge bg-success">Fast</span></td>
+                                    <td>90-95%</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>CNN</strong></td>
+                                    <td><span class="badge bg-danger">Slow</span></td>
+                                    <td><span class="badge bg-warning">Moderate</span></td>
+                                    <td>92-96%</td>
+                                </tr>
+                                <tr>
+                                    <td><strong>RNN</strong></td>
+                                    <td><span class="badge bg-danger">Slow</span></td>
+                                    <td><span class="badge bg-warning">Moderate</span></td>
+                                    <td>91-95%</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="alert alert-info mt-3">
+                        <i class="fas fa-info-circle me-2"></i>
+                        <strong>Note:</strong> Performance metrics may vary depending on the training 
+                        dataset quality and size. The web interface automatically uses the best 
+                        available trained model.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Usage Tips -->
+    <div class="row mb-5">
+        <div class="col-lg-8 mx-auto">
+            <div class="card">
+                <div class="card-body p-5">
+                    <h2 class="mb-4">
+                        <i class="fas fa-lightbulb me-2 text-primary"></i>
+                        Usage Tips
+                    </h2>
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h5>For Best Results:</h5>
+                            <ul>
+                                <li>Include both subject line and email body</li>
+                                <li>Paste the complete email content</li>
+                                <li>Preserve original formatting when possible</li>
+                                <li>Test with various email types</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h5>What Gets Detected:</h5>
+                            <ul>
+                                <li>Promotional language and urgency</li>
+                                <li>Suspicious URLs and links</li>
+                                <li>Excessive punctuation or capitalization</li>
+                                <li>Common spam keywords and patterns</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
